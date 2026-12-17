@@ -92,15 +92,20 @@ Pull Request: https://github.com/le1asqq/mispisit-lab/pull/5
 git clone -b lab5 https://github.com/le1asqq/mispisit-lab.git
 cd mispisit-lab
 docker compose up -d
+```
+
 Создайте один талон. Затем:
+```
 git checkout lab6
- docker compose up -d
+docker compose up -d
+```
 Сайт: http://localhost:8080  
 Образ в compose: `ghcr.io/le1asqq/mispisit-lab1:0.0.6`  
 Ветка: `lab6`  
 Pull Request: https://github.com/le1asqq/mispisit-lab/pull/6
 
 Копия и восстановление:
+```
 docker compose run --rm backup
 docker compose down -v
 docker compose up -d db
@@ -114,9 +119,10 @@ docker compose up -d
 git clone -b lab7 https://github.com/le1asqq/mispisit-lab.git
 cd mispisit-lab
 docker compose up -d
+```
 Сайт: http://localhost:8080  
 Страница помощи: http://localhost:8080/help  
 Образ в compose: `ghcr.io/le1asqq/mispisit-lab1:0.0.7`  
 Ветка: `lab7`  
 Pull Request: https://github.com/le1asqq/mispisit-lab/pull/7
-```
+
