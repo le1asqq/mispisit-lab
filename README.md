@@ -26,9 +26,13 @@
 ## Быстрая установка
 
 Репозиторий: https://github.com/le1asqq/mispisit-lab
+
 Ветка: lab7
-Pull Request: https://github.com/le1asqq/mispisit-lab/pull/НОМЕР
+
+Pull Request: https://github.com/le1asqq/mispisit-lab/pull/7
+
 Образ: ghcr.io/le1asqq/mispisit-lab1:0.0.7
+
 Адрес: http://localhost:8080
 
 ```
