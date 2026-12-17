@@ -1,4 +1,3 @@
-using Microsoft.EntityFrameworkCore;
 using SmartQueue.Data;
 using SmartQueue.Models;
 
@@ -21,7 +20,7 @@ public class TicketService
     public Ticket? GetById(int id) =>
         _db.Tickets.Find(id);
 
-    public Ticket Add(string serviceName)
+    public Ticket Add(string serviceName, string? priority)
     {
         var count = _db.Tickets.Count();
         var ticket = new Ticket
@@ -29,6 +28,7 @@ public class TicketService
             Number = $"A-{101 + count}",
             ServiceName = serviceName,
             Status = "Ждёт",
+            Priority = string.IsNullOrWhiteSpace(priority) ? "Обычный" : priority,
             CreatedAt = DateTime.UtcNow
         };
         _db.Tickets.Add(ticket);

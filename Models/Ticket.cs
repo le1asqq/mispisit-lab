@@ -6,5 +6,6 @@ public class Ticket
     public string Number { get; set; } = "";
     public string ServiceName { get; set; } = "";
     public string Status { get; set; } = "Ждёт";
+    public string Priority { get; set; } = "Обычный";
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 }

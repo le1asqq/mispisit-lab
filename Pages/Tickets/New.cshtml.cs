@@ -14,13 +14,13 @@ public class NewModel : PageModel
 
     public void OnGet() { }
 
-    public IActionResult OnPost(string serviceName)
+    public IActionResult OnPost(string serviceName, string priority)
     {
         if (string.IsNullOrWhiteSpace(serviceName))
         {
             return RedirectToPage("/AccessDenied");
         }
-        CreatedTicket = _service.Add(serviceName);
+        CreatedTicket = _service.Add(serviceName, priority);
         return Page();
     }
 }
