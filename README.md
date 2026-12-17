@@ -38,6 +38,7 @@
 ```
 git clone -b lab3 https://github.com/le1asqq/mispisit-lab.git
 cd mispisit-lab
+git checkout lab3
 docker compose up -d
 ```
 
